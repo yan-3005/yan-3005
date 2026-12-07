@@ -80,11 +80,11 @@ Mostly working in Java and Spring Boot; care a lot about API contracts, integrat
 
 ### Recent Activity
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#39846](https://github.com/open-metadata/OpenMetadata/pull/39846) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-2. 🔒 Closed issue [#35456](https://github.com/open-metadata/OpenMetadata/issues/35456) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-3. ℹ️ Labeled PR [#38857](https://github.com/open-metadata/OpenMetadata/pull/38857) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-4. 🔒 Closed issue [#38698](https://github.com/open-metadata/OpenMetadata/issues/38698) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
-5. 🔒 Closed issue [#30333](https://github.com/open-metadata/OpenMetadata/issues/30333) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+1. 🎉 Merged PR [#39846](https://github.com/open-metadata/OpenMetadata/pull/39846) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+2. 💪 Opened PR [#39846](https://github.com/open-metadata/OpenMetadata/pull/39846) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+3. 🔒 Closed issue [#35456](https://github.com/open-metadata/OpenMetadata/issues/35456) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+4. ℹ️ Labeled PR [#38857](https://github.com/open-metadata/OpenMetadata/pull/38857) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
+5. 🔒 Closed issue [#38698](https://github.com/open-metadata/OpenMetadata/issues/38698) in [open-metadata/OpenMetadata](https://github.com/open-metadata/OpenMetadata)
 <!--END_SECTION:activity-->
 
 ---
